@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "minecraft_version":  "1.20.1",
-    "loader":  "Fabric",
+    "loader":  "Farbic",
     "packages":  {
                      "base":  {
-                                  "url":  "https://github.com/username/repo/releases/download/v1.0.0/base.zip",
+                                  "url":  "https://raw.githubusercontent.com/karasuma-vinhtran/modpack_servergantet/refs/heads/main/manifest.json/v1.0.1/base.zip",
                                   "sha256":  "46c1ccce851ddc6677e60f0c4a55798726b1ed0f55f0f22d86edb1046038bf9a",
                                   "size_bytes":  25197788
                               },
                      "visuals":  {
-                                     "url":  "https://github.com/username/repo/releases/download/v1.0.0/visuals.zip",
+                                     "url":  "https://raw.githubusercontent.com/karasuma-vinhtran/modpack_servergantet/refs/heads/main/manifest.json/v1.0.1/visuals.zip",
                                      "sha256":  "69bc28374c2c1fa8d1b4c8c3cd03361c1cfefa52d4deae7ef8a591bcc25222ca",
                                      "size_bytes":  33744066
                                  }
