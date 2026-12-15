@@ -5,8 +5,8 @@
     "packages":  {
                      "base":  {
                                   "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.16/base.zip",
-                                  "sha256":  "15630635574023331f29fed5544b3185d510de33bc2640a1e3fb319f64f4284b",
-                                  "size_bytes":  340956383
+                                  "sha256":  "c3f487e8d73ee193bd041713f45508c231660c37295306ec845ffabb7db14d87",
+                                  "size_bytes":  336843623
                               },
                      "visuals":  {
                                      "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.16/visuals.zip",
@@ -206,12 +206,6 @@
                                   "id":  "createframed",
                                   "title":  "Create: Framed",
                                   "description":  "Thêm các loại kính khung và khối trang trí đồng bộ phong cách với Create.",
-                                  "source":  "Modrinth"
-                              },
-                              {
-                                  "id":  "create_dd",
-                                  "title":  "Create: Dreams & Desires",
-                                  "description":  "Mở rộng thêm máy móc, vật liệu, khối xây dựng và công thức sản xuất cho Create.",
                                   "source":  "Modrinth"
                               },
                               {
@@ -518,12 +512,6 @@
                                   "id":  "shulkerboxtooltip",
                                   "title":  "Shulker Box Tooltip",
                                   "description":  "Cho phép xem trước các vật phẩm bên trong Hộp Shulker ngay trong túi đồ.",
-                                  "source":  "Modrinth"
-                              },
-                              {
-                                  "id":  "sliceanddice",
-                                  "title":  "Create Slice & Dice",
-                                  "description":  "Kết nối mod Create và Farmer's Delight để tự động hóa quy trình sơ chế và nấu ăn.",
                                   "source":  "Modrinth"
                               },
                               {
