@@ -5,8 +5,8 @@
     "packages":  {
                      "base":  {
                                   "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.16/base.zip",
-                                  "sha256":  "67952f6a5a422ce49de26b106172d7370f594003801f77009325436375f0071b",
-                                  "size_bytes":  342203377
+                                  "sha256":  "15630635574023331f29fed5544b3185d510de33bc2640a1e3fb319f64f4284b",
+                                  "size_bytes":  340956383
                               },
                      "visuals":  {
                                      "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.16/visuals.zip",
