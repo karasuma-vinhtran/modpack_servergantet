@@ -1,17 +1,17 @@
 {
-    "version":  "1.0.1",
+    "version":  "26.12.15",
     "minecraft_version":  "1.20.1",
     "loader":  "Farbic",
     "packages":  {
                      "base":  {
-                                  "url":  "https://raw.githubusercontent.com/karasuma-vinhtran/modpack_servergantet/refs/heads/main/manifest.json/v1.0.1/base.zip",
-                                  "sha256":  "46c1ccce851ddc6677e60f0c4a55798726b1ed0f55f0f22d86edb1046038bf9a",
-                                  "size_bytes":  25197788
+                                  "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/v26.12.15/base.zip",
+                                  "sha256":  "3671eab3b8f1e31c17af82346e8b221ff1170170d4b3b532e11ba6651c56f944",
+                                  "size_bytes":  342195800
                               },
                      "visuals":  {
-                                     "url":  "https://raw.githubusercontent.com/karasuma-vinhtran/modpack_servergantet/refs/heads/main/manifest.json/v1.0.1/visuals.zip",
-                                     "sha256":  "69bc28374c2c1fa8d1b4c8c3cd03361c1cfefa52d4deae7ef8a591bcc25222ca",
-                                     "size_bytes":  33744066
+                                     "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/v26.12.15/visuals.zip",
+                                     "sha256":  "50543de5fb6b6720a0389128bd0e27a18665e0f1738babc94bf3514bc3c107db",
+                                     "size_bytes":  78520375
                                  }
                  },
     "mods":  {
@@ -19,261 +19,783 @@
                               {
                                   "id":  "advancementplaques",
                                   "title":  "Advancement Plaques",
-                                  "description":  "Thay đổi thông báo hoàn thành thành tựu thành bảng hiệu nổi bật và đẹp mắt hơn.",
+                                  "description":  "Thay thế thông báo thành tựu mặc định bằng các tấm bảng trang trí bắt mắt.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "alexsmobs",
+                                  "title":  "Alex's Mobs",
+                                  "description":  "Thêm hàng chục loài sinh vật mới đa dạng, chân thực vào thế giới Minecraft.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "alloy_forgery",
+                                  "title":  "Alloy Forgery",
+                                  "description":  "Thêm hệ thống lò luyện hợp kim đa khối để nung và chế tạo kim loại mới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "amendments",
+                                  "title":  "Amendments",
+                                  "description":  "Cải tiến các khối trang trí có sẵn như vạc, đèn lồng, giá để sách và bánh ngọt.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "appleskin",
                                   "title":  "AppleSkin",
-                                  "description":  "Hiển thị thông tin chi tiết về độ no và khả năng hồi phục của thức ăn trên thanh đói.",
+                                  "description":  "Hiển thị thông tin chi tiết về độ no và chỉ số hồi phục của thức ăn trên thanh HUD.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "badoptimizations",
-                                  "title":  "BadOptimizations",
-                                  "description":  "Tối ưu hóa các thành phần ít được chú ý như ánh sáng bầu trời và thuật toán game để tăng hiệu năng.",
+                                  "id":  "architectury",
+                                  "title":  "Architectury API",
+                                  "description":  "Thư viện trung gian hỗ trợ các mod đa nền tảng hoạt động trên Fabric.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "artifacts",
+                                  "title":  "Artifacts",
+                                  "description":  "Thêm các cổ vật và phụ kiện quý hiếm có thể trang bị để nhận hiệu ứng đặc biệt.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "athena",
+                                  "title":  "Athena",
+                                  "description":  "Thư viện hỗ trợ kết nối vân bề mặt (CTM) cho các khối trong nhiều mod trang trí.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "balm",
                                   "title":  "Balm",
-                                  "description":  "Thư viện nền tảng bắt buộc cho các mod của nhà phát triển BlayTheNinth.",
+                                  "description":  "Thư viện lõi cần thiết cho các mod của nhà phát triển BlayTheNinth.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "bclib",
+                                  "title":  "BCLib",
+                                  "description":  "Thư viện lõi hỗ trợ các mod mở rộng thế giới như BetterEnd và BetterNether.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "betterend",
+                                  "title":  "BetterEnd",
+                                  "description":  "Đại tu chiều không gian The End với quần xã sinh vật, tài nguyên và sinh vật mới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "betternether",
+                                  "title":  "BetterNether",
+                                  "description":  "Mở rộng Địa Ngục (Nether) với nhiều quần xã, thực vật, vật liệu và công trình mới.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "betteradvancements",
                                   "title":  "Better Advancements",
-                                  "description":  "Mở rộng và cải thiện giao diện xem cây thành tựu trực quan, dễ theo dõi hơn.",
+                                  "description":  "Cải thiện giao diện cây thành tựu giúp dễ quan sát và theo dõi tiến trình hơn.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "blanket-client-tweaks",
+                                  "title":  "Blanket Client Tweaks",
+                                  "description":  "Tổng hợp nhiều tinh chỉnh nhỏ giúp tối ưu trải nghiệm chơi ở phía client.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "bosses_of_mass_destruction",
+                                  "title":  "Bosses of Mass Destruction",
+                                  "description":  "Thêm các con trùm khổng lồ với cơ chế chiến đấu độc đáo và phần thưởng giá trị.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "c2me",
+                                  "title":  "Concurrent Chunk Management Engine (C2ME)",
+                                  "description":  "Tối ưu hóa tốc độ tải, tạo và xử lý chunk bằng cách tận dụng đa luồng CPU.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "cardinal-components-api",
+                                  "title":  "Cardinal Components API",
+                                  "description":  "Thư viện cung cấp hệ thống lưu trữ dữ liệu tùy chỉnh cho thực thể, khối và thế giới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "carpet-fixes",
+                                  "title":  "Carpet Fixes",
+                                  "description":  "Sửa hàng loạt lỗi cơ chế và tối ưu hiệu năng cho game gốc và mod Carpet.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "carryon",
                                   "title":  "Carry On",
-                                  "description":  "Cho phép nhấc và di chuyển rương, máy móc hoặc sinh vật nhỏ bằng tay không.",
+                                  "description":  "Cho phép người chơi nhấc và di chuyển trực tiếp rương, khối chức năng hoặc sinh vật nhỏ.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "chipped",
+                                  "title":  "Chipped",
+                                  "description":  "Thêm hàng nghìn biến thể trang trí cho các khối xây dựng cơ bản thông qua bàn chế tạo riêng.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "cloth-config",
                                   "title":  "Cloth Config API",
-                                  "description":  "Thư viện hỗ trợ tạo giao diện cấu hình tùy chỉnh cho nhiều mod khác nhau.",
+                                  "description":  "Thư viện tạo giao diện cấu hình (config screen) chuẩn cho các mod Fabric.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "connector",
-                                  "title":  "Sinytra Connector",
-                                  "description":  "Lớp tương thích cho phép chạy trực tiếp các mod Fabric trên nền tảng NeoForge.",
+                                  "id":  "clumps",
+                                  "title":  "Clumps",
+                                  "description":  "Gộp các quả cầu kinh nghiệm ở gần nhau thành một để giảm giật lag khi farm.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "codxlib",
+                                  "title":  "CodxLib",
+                                  "description":  "Thư viện hỗ trợ kỹ thuật dùng chung cho một số mod Fabric.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "comforts",
+                                  "title":  "Comforts",
+                                  "description":  "Thêm túi ngủ và võng giúp ngủ qua đêm hoặc qua ngày mà không đặt lại điểm hồi sinh.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "continuity",
                                   "title":  "Continuity",
-                                  "description":  "Hỗ trợ kết nối vân bề mặt (Connected Textures) liền mạch cho kính và nhiều khối khác.",
+                                  "description":  "Hỗ trợ kết nối vân bề mặt liền mạch (như kính, giá sách) tương tự OptiFine.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "cookingforblockheads",
-                                  "title":  "Cooking for Blockheads",
-                                  "description":  "Thêm hệ thống nhà bếp thông minh tự động nhận diện nguyên liệu và công thức nấu ăn.",
+                                  "id":  "copycats",
+                                  "title":  "Create: Copycats+",
+                                  "description":  "Mở rộng các khối sao chép hình dạng và vật liệu cho mod Create.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "extradelight",
-                                  "title":  "Extra Delight",
-                                  "description":  "Mở rộng Farmer's Delight với hàng trăm món ăn, nguyên liệu và dụng cụ nhà bếp mới.",
+                                  "id":  "coroutil",
+                                  "title":  "CoroUtil",
+                                  "description":  "Thư viện lõi chứa các công cụ và hệ thống AI dùng chung cho các mod của Corosus.",
                                   "source":  "CurseForge"
                               },
                               {
-                                  "id":  "farmersdelight",
-                                  "title":  "Farmer's Delight",
-                                  "description":  "Mở rộng hệ thống nông nghiệp và nấu ăn với nhiều loại cây trồng, món ăn đa dạng.",
+                                  "id":  "create",
+                                  "title":  "Create",
+                                  "description":  "Mod cơ khí tự động hóa với bánh răng, băng chuyền, động cơ và công trình chuyển động.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "fast-ip-ping",
-                                  "title":  "Fast IP Ping",
-                                  "description":  "Tăng tốc độ kiểm tra độ trễ (ping) của máy chủ bằng cách bỏ qua phân giải DNS ngược chậm.",
+                                  "id":  "create_new_age",
+                                  "title":  "Create: New Age",
+                                  "description":  "Bổ sung hệ thống phát điện, nam châm, dây dẫn và năng lượng hạt nhân cho Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "createaddition",
+                                  "title":  "Create Crafts & Additions",
+                                  "description":  "Tích hợp điện năng, động cơ điện, dây dẫn và nhiều công thức chế tạo mới cho Create.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "createdeco",
+                                  "title":  "Create Deco",
+                                  "description":  "Thêm nhiều khối trang trí công nghiệp như gạch, cửa sắt, lan can và biển báo cho Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "createframed",
+                                  "title":  "Create: Framed",
+                                  "description":  "Thêm các loại kính khung và khối trang trí đồng bộ phong cách với Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "create_dd",
+                                  "title":  "Create: Dreams & Desires",
+                                  "description":  "Mở rộng thêm máy móc, vật liệu, khối xây dựng và công thức sản xuất cho Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "creeperoverhaul",
+                                  "title":  "Creeper Overhaul",
+                                  "description":  "Làm mới ngoại hình và hành vi của Creeper theo từng quần xã sinh vật khác nhau.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "crittersandcompanions",
+                                  "title":  "Critters and Companions",
+                                  "description":  "Thêm các loài động vật nhỏ dễ thương có thể thuần hóa làm thú cưng.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "design_decor",
+                                  "title":  "Create: Design n' Decor",
+                                  "description":  "Bổ sung bộ sưu tập nội thất và khối trang trí mang phong cách công nghiệp cho Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "eatinganimationid",
+                                  "title":  "Eating Animation",
+                                  "description":  "Thêm hiệu ứng hoạt ảnh từng giai đoạn khi nhân vật ăn uống.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "endermanoverhaul",
+                                  "title":  "Enderman Overhaul",
+                                  "description":  "Thêm nhiều biến thể Enderman độc đáo phù hợp với từng quần xã sinh vật.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "entityculling",
+                                  "title":  "EntityCulling",
+                                  "description":  "Bỏ qua việc render các thực thể và khối bị che khuất sau tường để tăng FPS.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "entity_model_features",
+                                  "title":  "[EMF] Entity Model Features",
+                                  "description":  "Hỗ trợ định dạng mô hình thực thể tùy chỉnh (CEM) của OptiFine trên Fabric.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "entity_texture_features",
+                                  "title":  "[ETF] Entity Texture Features",
+                                  "description":  "Hỗ trợ vân bề mặt thực thể ngẫu nhiên và phát sáng từ các gói tài nguyên OptiFine.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "etched",
+                                  "title":  "Etched",
+                                  "description":  "Cho phép tự tạo đĩa nhạc tùy chỉnh từ liên kết âm thanh và phát qua máy hát.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "fabric-api",
+                                  "title":  "Fabric API",
+                                  "description":  "Bộ API cốt lõi và bắt buộc để hầu hết các mod Fabric có thể hoạt động.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "carpet",
+                                  "title":  "Carpet Mod",
+                                  "description":  "Cung cấp công cụ kỹ thuật, điều khiển quy tắc game và theo dõi hiệu năng server.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "fabric-language-kotlin",
+                                  "title":  "Fabric Language Kotlin",
+                                  "description":  "Thư viện hỗ trợ chạy các mod Fabric được viết bằng ngôn ngữ lập trình Kotlin.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "fakerlib",
+                                  "title":  "FakerLib",
+                                  "description":  "Thư viện tiện ích hỗ trợ các tính năng giả lập dữ liệu và render cho mod.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "farmersdelight",
+                                  "title":  "Farmer's Delight Refabricated",
+                                  "description":  "Mở rộng nông nghiệp và nấu ăn với nhiều nguyên liệu, dụng cụ bếp và món ăn mới.",
                                   "source":  "Modrinth"
                               },
                               {
                                   "id":  "ferritecore",
                                   "title":  "FerriteCore",
-                                  "description":  "Giảm đáng kể mức tiêu thụ bộ nhớ RAM của game thông qua tối ưu hóa cấu trúc dữ liệu.",
+                                  "description":  "Giảm đáng kể mức tiêu thụ RAM của Minecraft bằng cách tối ưu hóa dữ liệu khối.",
                                   "source":  "Modrinth"
                               },
                               {
-                                  "id":  "forgified-fabric-api",
-                                  "title":  "Forgified Fabric API",
-                                  "description":  "Phiên bản chuyển đổi của Fabric API để hỗ trợ các mod Fabric chạy qua Sinytra Connector.",
+                                  "id":  "formidablefarmland",
+                                  "title":  "Formidable Farmland",
+                                  "description":  "Ngăn đất canh tác bị giẫm nát và cải thiện cơ chế trồng trọt.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "friendsandfoes",
+                                  "title":  "Friends&Foes",
+                                  "description":  "Thêm các sinh vật từng thua trong các cuộc bình chọn Mob Vote của Minecraft.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "fusion",
+                                  "title":  "Fusion (Connected Textures)",
+                                  "description":  "Thư viện hỗ trợ kết nối vân bề mặt và hiệu ứng hình ảnh nâng cao cho các mod.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "geckolib",
+                                  "title":  "GeckoLib",
+                                  "description":  "Engine hoạt ảnh 3D giúp các mod tạo chuyển động mượt mà và phức tạp cho sinh vật.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "ghosts",
+                                  "title":  "Ghosts",
+                                  "description":  "Thêm các hồn ma đáng yêu có thể kết bạn và tương tác trong thế giới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "golemoverhaul",
+                                  "title":  "Golem Overhaul",
+                                  "description":  "Thêm nhiều loại Golem mới được chế tạo từ các vật liệu khác nhau với kỹ năng riêng.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "guardvillagers",
+                                  "title":  "Guard Villagers",
+                                  "description":  "Thêm dân làng lính canh được trang bị vũ khí để bảo vệ làng khỏi quái vật.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "handcrafted",
+                                  "title":  "Handcrafted",
+                                  "description":  "Thêm hàng loạt đồ nội thất chi tiết như bàn, ghế, giường, kệ và vật trang trí.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "iceberg",
+                                  "title":  "Iceberg",
+                                  "description":  "Thư viện lõi chứa các tiện ích đồ họa và sự kiện cho các mod của Grend.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "immediatelyfast",
+                                  "title":  "ImmediatelyFast",
+                                  "description":  "Tăng tốc độ render giao diện, thực thể, khối thực thể và chữ để cải thiện FPS.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "immersive_paintings",
+                                  "title":  "Immersive Paintings",
+                                  "description":  "Cho phép tải ảnh tùy chỉnh từ máy tính hoặc URL để làm tranh treo tường trong game.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "indium",
+                                  "title":  "Indium",
+                                  "description":  "Bổ sung hỗ trợ Fabric Rendering API cho Sodium để tương thích với các mod đồ họa.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "jade",
+                                  "title":  "Jade",
+                                  "description":  "Hiển thị khung thông tin chi tiết về khối và thực thể mà người chơi đang nhìn vào.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "krypton",
+                                  "title":  "Krypton",
+                                  "description":  "Tối ưu hóa ngăn xếp mạng (network stack) giúp giảm lag và tải CPU khi chơi mạng.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "lambdynamiclights",
+                                  "title":  "LambDynamicLights",
+                                  "description":  "Thêm hiệu ứng ánh sáng động khi cầm đuốc, vật phẩm phát sáng hoặc khi thực thể cháy.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "lithium",
+                                  "title":  "Lithium",
+                                  "description":  "Tối ưu hóa toàn diện logic game, vật lý và AI của sinh vật mà không đổi cơ chế gốc.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "memoryleakfix",
+                                  "title":  "Memory Leak Fix",
+                                  "description":  "Sửa các lỗi rò rỉ bộ nhớ (RAM) ở cả phía client và server của Minecraft.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "modernfix",
+                                  "title":  "ModernFix",
+                                  "description":  "Tối ưu hóa toàn diện thời gian khởi động, mức sử dụng bộ nhớ và sửa nhiều lỗi game.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "modmenu",
+                                  "title":  "Mod Menu",
+                                  "description":  "Thêm menu quản lý danh sách mod đã cài đặt và truy cập nhanh cài đặt của từng mod.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "moonlight",
+                                  "title":  "Moonlight Lib",
+                                  "description":  "Thư viện lõi hỗ trợ các mod như Supplementaries và Amendments.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "moreculling",
+                                  "title":  "More Culling",
+                                  "description":  "Tăng cường loại bỏ render các mặt khối và thực thể không nhìn thấy để tăng FPS.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "mousetweaks",
+                                  "title":  "Mouse Tweaks",
+                                  "description":  "Cải thiện thao tác chuột trong kho đồ với tính năng kéo thả và cuộn chuột nhanh.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "mythicmetals",
+                                  "title":  "Mythic Metals",
+                                  "description":  "Thêm hàng chục loại quặng, hợp kim, vũ khí và giáp thần thoại mới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "mythicmetals_decorations",
+                                  "title":  "Mythic Metals Decorations",
+                                  "description":  "Bổ sung các khối xây dựng và vật phẩm trang trí làm từ kim loại của Mythic Metals.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "naturalist",
+                                  "title":  "Naturalist",
+                                  "description":  "Thêm nhiều loài động vật hoang dã sống động tương tác tự nhiên với môi trường.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "npc-variety",
+                                  "title":  "NPC Variety",
+                                  "description":  "Tăng sự đa dạng về ngoại hình và trang phục cho dân làng và các NPC.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "ok_zoomer",
+                                  "title":  "Ok Zoomer",
+                                  "description":  "Thêm tính năng phóng to tầm nhìn (zoom) mượt mà và nhiều tùy chỉnh giống OptiFine.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "owo",
+                                  "title":  "oωo (owo-lib)",
+                                  "description":  "Thư viện hỗ trợ giao diện người dùng (UI) và các công cụ lập trình cho mod Fabric.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "philipsruins",
+                                  "title":  "Philip's Ruins",
+                                  "description":  "Tạo thêm nhiều tàn tích cổ đại, hầm ngục và công trình bí ẩn để khám phá.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "polymorph",
+                                  "title":  "Polymorph",
+                                  "description":  "Giải quyết xung đột công thức chế tạo bằng cách cho phép chọn kết quả mong muốn.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "rechiseled",
+                                  "title":  "Rechiseled",
+                                  "description":  "Thêm dụng cụ đục giúp biến đổi các khối cơ bản thành hàng trăm mẫu trang trí đẹp mắt.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "rechiseledcreate",
+                                  "title":  "Rechiseled: Create",
+                                  "description":  "Tích hợp thêm các khối trang trí theo phong cách mod Create vào bàn đục Rechiseled.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "reeses-sodium-options",
+                                  "title":  "Reese's Sodium Options",
+                                  "description":  "Thiết kế lại menu cài đặt đồ họa của Sodium theo dạng thanh cuộn trực quan, dễ dùng.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "resourcefulconfig",
+                                  "title":  "Resourceful Config",
+                                  "description":  "Thư viện quản lý và tạo giao diện cấu hình cho các mod của Team Resourceful.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "resourcefullib",
+                                  "title":  "Resourceful Lib",
+                                  "description":  "Thư viện lõi chứa các tiện ích dùng chung cho các mod của Team Resourceful.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "ribbits",
+                                  "title":  "Ribbits",
+                                  "description":  "Thêm chủng tộc người ếch sống trong các ngôi làng đầm lầy cùng nhạc cụ độc đáo.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "shulkerboxtooltip",
+                                  "title":  "Shulker Box Tooltip",
+                                  "description":  "Cho phép xem trước các vật phẩm bên trong Hộp Shulker ngay trong túi đồ.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "sliceanddice",
+                                  "title":  "Create Slice & Dice",
+                                  "description":  "Kết nối mod Create và Farmer's Delight để tự động hóa quy trình sơ chế và nấu ăn.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "sodium",
+                                  "title":  "Sodium",
+                                  "description":  "Tối ưu hóa engine render của Minecraft, giúp tăng mạnh FPS và giảm giật lag.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "railways",
+                                  "title":  "Create: Steam 'n' Rails",
+                                  "description":  "Mở rộng hệ thống đường ray, đầu máy xe lửa, tín hiệu và người lái tàu cho Create.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "supermartijn642configlib",
+                                  "title":  "SuperMartijn642's Config Lib",
+                                  "description":  "Thư viện quản lý file cấu hình dùng chung cho các mod của SuperMartijn642.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "supermartijn642corelib",
+                                  "title":  "SuperMartijn642's Core Lib",
+                                  "description":  "Thư viện lõi chứa các hàm nền tảng cho các mod của SuperMartijn642.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "supplementaries",
+                                  "title":  "Supplementaries",
+                                  "description":  "Bổ sung hàng loạt vật phẩm và khối trang trí hữu ích như biển chỉ đường, lọ, dây thừng.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "terrablender",
+                                  "title":  "TerraBlender",
+                                  "description":  "Thư viện hỗ trợ tích hợp mượt mà các quần xã sinh vật tùy chỉnh từ nhiều mod khác nhau.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "toms_storage",
+                                  "title":  "Tom's Simple Storage Mod",
+                                  "description":  "Cung cấp hệ thống lưu trữ tập trung đơn giản giúp kết nối và tìm đồ trong nhiều rương.",
+                                  "source":  "CurseForge"
+                              },
+                              {
+                                  "id":  "travelerstitles",
+                                  "title":  "Traveler's Titles",
+                                  "description":  "Hiển thị tên quần xã sinh vật và chiều không gian trên màn hình khi bạn bước vào.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "trinkets",
+                                  "title":  "Trinkets",
+                                  "description":  "Thêm các ô trang bị phụ kiện (nhẫn, dây chuyền, thắt lưng) vào giao diện nhân vật.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "veinmining",
+                                  "title":  "Vein Mining",
+                                  "description":  "Cho phép đào toàn bộ mạch quặng hoặc cụm khối cùng loại chỉ bằng một lần phá.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "watut",
+                                  "title":  "What Are They Up To (Watut)",
+                                  "description":  "Hiển thị trạng thái hành động của người chơi khác (đang mở rương, gõ chat, cài đặt).",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "waystones",
+                                  "title":  "Waystones",
+                                  "description":  "Thêm các cột đá dịch chuyển cho phép di chuyển nhanh giữa các địa điểm đã kích hoạt.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "xaerominimap",
+                                  "title":  "Xaero's Minimap",
+                                  "description":  "Thêm bản đồ nhỏ ở góc màn hình hiển thị địa hình, sinh vật và các điểm đánh dấu.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "xaeroworldmap",
+                                  "title":  "Xaero's World Map",
+                                  "description":  "Thêm bản đồ thế giới toàn màn hình tự động ghi lại toàn bộ vùng đất đã khám phá.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "yet_another_config_lib_v3",
+                                  "title":  "YetAnotherConfigLib (YACL)",
+                                  "description":  "Thư viện tạo giao diện cấu hình hiện đại và nhiều tính năng cho các mod Fabric.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "yungsapi",
+                                  "title":  "YUNG's API",
+                                  "description":  "Thư viện lõi bắt buộc cho bộ mod cải tiến công trình của YUNGNICKYOUNG.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "yungscavebiomes",
+                                  "title":  "YUNG's Cave Biomes",
+                                  "description":  "Thêm các quần xã hang động ngầm độc đáo với khối, thực vật và môi trường mới.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "zenith",
+                                  "title":  "Zenith",
+                                  "description":  "Bản port của mod Apotheosis lên Fabric, nâng cấp hệ thống phù phép, độc dược và trang bị.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "zenith_attributes",
+                                  "title":  "Zenith Attributes",
+                                  "description":  "Bản port của Apothic Attributes lên Fabric, mở rộng chỉ số thuộc tính cho thực thể.",
+                                  "source":  "Modrinth"
+                              },
+                              {
+                                  "id":  "zfastnoise",
+                                  "title":  "zFastNoise",
+                                  "description":  "Thư viện thuật toán tạo nhiễu (noise) tốc độ cao hỗ trợ quá trình tạo địa hình thế giới.",
                                   "source":  "Modrinth"
                               }
                           ],
                  "visuals":  [
                                  {
-                                     "id":  "fpsoverlay",
-                                     "title":  "FPS Overlay",
-                                     "description":  "Hiển thị bộ đếm chỉ số FPS gọn nhẹ ngay trên màn hình chơi game.",
+                                     "id":  "ambientsounds",
+                                     "title":  "AmbientSounds 6",
+                                     "description":  "Thêm âm thanh môi trường sống động như tiếng gió, chim hót, sóng biển theo từng khu vực.",
+                                     "source":  "CurseForge"
+                                 },
+                                 {
+                                     "id":  "betteranimationscollection",
+                                     "title":  "Better Animations Collection",
+                                     "description":  "Cải thiện và làm mượt chuyển động của nhiều loài sinh vật trong game.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "iceberg",
-                                     "title":  "Iceberg",
-                                     "description":  "Thư viện cốt lõi cung cấp các tiện ích giao diện và hiệu ứng cho nhiều mod của Grend.",
+                                     "id":  "cameraoverhaul",
+                                     "title":  "Camera Overhaul",
+                                     "description":  "Thêm hiệu ứng nghiêng và rung nhẹ góc nhìn theo chuyển động để tăng cảm giác chân thực.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "immediatelyfast",
-                                     "title":  "ImmediatelyFast",
-                                     "description":  "Tăng tốc độ render giao diện người dùng (GUI), thực thể và văn bản trong game.",
+                                     "id":  "chat_heads",
+                                     "title":  "Chat Heads",
+                                     "description":  "Hiển thị biểu tượng khuôn mặt của người chơi ngay bên cạnh tin nhắn trong khung chat.",
+                                     "source":  "Modrinth"
+                                 },
+                                 {
+                                     "id":  "creativecore",
+                                     "title":  "CreativeCore",
+                                     "description":  "Thư viện lõi cần thiết cho các mod của CreativeMD như AmbientSounds và ItemPhysic.",
+                                     "source":  "CurseForge"
+                                 },
+                                 {
+                                     "id":  "equipmentcompare",
+                                     "title":  "Equipment Compare",
+                                     "description":  "Hiển thị bảng so sánh trực tiếp chỉ số trang bị đang di chuột với đồ đang mặc.",
+                                     "source":  "CurseForge"
+                                 },
+                                 {
+                                     "id":  "fallingleaves",
+                                     "title":  "Falling Leaves",
+                                     "description":  "Tạo hiệu ứng lá cây rơi lả tả từ tán cây để khung cảnh thiên nhiên thêm sinh động.",
+                                     "source":  "Modrinth"
+                                 },
+                                 {
+                                     "id":  "firstperson",
+                                     "title":  "First-person Model",
+                                     "description":  "Hiển thị toàn bộ cơ thể nhân vật ở góc nhìn thứ nhất thay vì chỉ thấy mỗi bàn tay.",
+                                     "source":  "Modrinth"
+                                 },
+                                 {
+                                     "id":  "forgeconfigapiport",
+                                     "title":  "Forge Config API Port",
+                                     "description":  "Cho phép các mod trên Fabric sử dụng hệ thống cấu hình của Forge.",
+                                     "source":  "Modrinth"
+                                 },
+                                 {
+                                     "id":  "grand-teleport",
+                                     "title":  "Grand Teleport",
+                                     "description":  "Thêm hiệu ứng hình ảnh và âm thanh hoành tráng khi thực hiện dịch chuyển tức thời.",
+                                     "source":  "Modrinth"
+                                 },
+                                 {
+                                     "id":  "held-item-info",
+                                     "title":  "Held Item Info",
+                                     "description":  "Hiển thị thông tin phụ (như phù phép, hiệu ứng thuốc) của vật phẩm đang cầm trên tay.",
                                      "source":  "Modrinth"
                                  },
                                  {
                                      "id":  "inventoryprofilesnext",
                                      "title":  "Inventory Profiles Next",
-                                     "description":  "Hỗ trợ sắp xếp túi đồ, tự động thay thế công cụ hỏng và quản lý rương nhanh chóng.",
+                                     "description":  "Thêm nút sắp xếp nhanh túi đồ, rương và tự động thay thế công cụ khi sắp hỏng.",
                                      "source":  "Modrinth"
                                  },
                                  {
                                      "id":  "iris",
                                      "title":  "Iris Shaders",
-                                     "description":  "Hỗ trợ chạy Shader làm đẹp ánh sáng, bóng đổ và mặt nước tương thích với Sodium.",
+                                     "description":  "Hỗ trợ chạy các gói Shader làm đẹp ánh sáng, bóng đổ và mặt nước tương thích với Sodium.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "jade",
-                                     "title":  "Jade",
-                                     "description":  "Hiển thị thông tin chi tiết của khối hoặc sinh vật khi người chơi trỏ tâm ngắm vào.",
-                                     "source":  "Modrinth"
+                                     "id":  "itemphysiclite",
+                                     "title":  "ItemPhysic Lite",
+                                     "description":  "Thêm hiệu ứng vật lý giúp vật phẩm rơi nằm ngang trên mặt đất thay vì lơ lửng.",
+                                     "source":  "CurseForge"
                                  },
                                  {
-                                     "id":  "jei",
-                                     "title":  "Just Enough Items (JEI)",
-                                     "description":  "Tra cứu công thức chế tạo, nấu nướng và công dụng của mọi vật phẩm trong game.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "kaleidoscopecookery",
-                                     "title":  "Kaleidoscope Cookery",
-                                     "description":  "Thêm trải nghiệm nấu nướng tương tác trực quan với chảo, nồi và nhiều món ăn phong phú.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "kotlinforforge",
-                                     "title":  "Kotlin for Forge",
-                                     "description":  "Thư viện bổ sung ngôn ngữ lập trình Kotlin cho các mod chạy trên Forge/NeoForge.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "lambdynamiclights",
-                                     "title":  "LambDynamicLights",
-                                     "description":  "Tạo ánh sáng động khi người chơi cầm đuốc hoặc vật phẩm phát sáng trên tay.",
+                                     "id":  "jacaranda",
+                                     "title":  "Jacaranda",
+                                     "description":  "Thêm cây phượng tím (Jacaranda) cùng các khối gỗ trang trí màu tím lãng mạn.",
                                      "source":  "Modrinth"
                                  },
                                  {
                                      "id":  "libipn",
                                      "title":  "libIPN",
-                                     "description":  "Thư viện bắt buộc dành cho mod quản lý túi đồ Inventory Profiles Next.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "lithium",
-                                     "title":  "Lithium",
-                                     "description":  "Tối ưu hóa toàn diện vật lý, AI sinh vật và logic tick của máy chủ/thế giới mà không đổi cơ chế.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "mezz_config",
-                                     "title":  "Mezz Config",
-                                     "description":  "Thư viện cấu hình hỗ trợ cho các mod được phát triển bởi tác giả mezz (như JEI).",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "modernfix",
-                                     "title":  "ModernFix",
-                                     "description":  "Cải thiện tốc độ khởi động game, giảm sử dụng RAM và sửa nhiều lỗi hiệu năng ẩn.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "mousetweaks",
-                                     "title":  "Mouse Tweaks",
-                                     "description":  "Cải thiện thao tác kéo, thả và lăn chuột khi quản lý vật phẩm trong túi đồ và rương.",
+                                     "description":  "Thư viện lõi bắt buộc để mod Inventory Profiles Next hoạt động.",
                                      "source":  "Modrinth"
                                  },
                                  {
                                      "id":  "notenoughanimations",
                                      "title":  "Not Enough Animations",
-                                     "description":  "Bổ sung các hoạt ảnh góc nhìn thứ ba mượt mà như ăn uống, cầm bản đồ, leo thang.",
+                                     "description":  "Bổ sung nhiều hoạt ảnh góc nhìn thứ ba như xem bản đồ, chèo thuyền, ăn uống.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "ok_zoomer",
-                                     "title":  "Ok Zoomer",
-                                     "description":  "Thêm tính năng thu phóng (zoom) góc nhìn mượt mà với nhiều tùy chọn phóng đại.",
+                                     "id":  "presencefootsteps",
+                                     "title":  "Presence Footsteps",
+                                     "description":  "Cải tiến âm thanh bước chân chân thực theo từng loại vật liệu bề mặt và trạng thái.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "pamhc2crops",
-                                     "title":  "Pam's HarvestCraft 2 - Crops",
-                                     "description":  "Bổ sung hàng chục loại cây trồng và hạt giống nông sản mới vào thế giới.",
-                                     "source":  "CurseForge"
-                                 },
-                                 {
-                                     "id":  "pamhc2foodcore",
-                                     "title":  "Pam's HarvestCraft 2 - Food Core",
-                                     "description":  "Gói nền tảng thêm dụng cụ nhà bếp và các công thức chế biến thực phẩm cơ bản.",
-                                     "source":  "CurseForge"
-                                 },
-                                 {
-                                     "id":  "pamhc2foodextended",
-                                     "title":  "Pam's HarvestCraft 2 - Food Extended",
-                                     "description":  "Mở rộng thực đơn với hàng trăm món ăn và thức uống đa dạng từ nguyên liệu nông sản.",
-                                     "source":  "CurseForge"
-                                 },
-                                 {
-                                     "id":  "pamhc2trees",
-                                     "title":  "Pam's HarvestCraft 2 - Trees",
-                                     "description":  "Thêm nhiều loại cây ăn quả và cây lấy nguyên liệu mới mọc tự nhiên trong thế giới.",
-                                     "source":  "CurseForge"
-                                 },
-                                 {
-                                     "id":  "particlerain",
-                                     "title":  "Particle Rain",
-                                     "description":  "Thay thế hiệu ứng mưa và tuyết mặc định bằng hệ thống hạt (particle) chân thực hơn.",
+                                     "id":  "punchy",
+                                     "title":  "Punchy",
+                                     "description":  "Cải thiện hoạt ảnh vung tay, đánh đấm và tương tác vật phẩm ở góc nhìn thứ nhất.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "sodium-extra",
-                                     "title":  "Sodium Extra",
-                                     "description":  "Bổ sung nhiều tùy chọn đồ họa nâng cao, tắt/bật hiệu ứng hạt và hoạt ảnh cho Sodium.",
+                                     "id":  "puzzleslib",
+                                     "title":  "Puzzles Lib",
+                                     "description":  "Thư viện lõi hỗ trợ các mod của nhà phát triển Fuzs.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "sodium",
-                                     "title":  "Sodium",
-                                     "description":  "Tối ưu hóa engine render, tăng mạnh FPS và giảm giật lag.",
+                                     "id":  "sound_physics_remastered",
+                                     "title":  "Sound Physics Remastered",
+                                     "description":  "Mô phỏng hiệu ứng vang vọng, dội âm và cản âm chân thực trong hang động và công trình.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "tpa",
-                                     "title":  "TPA",
-                                     "description":  "Thêm lệnh xin dịch chuyển tức thời (/tpa) đến vị trí người chơi khác trong thế giới.",
+                                     "id":  "visuality",
+                                     "title":  "Visuality",
+                                     "description":  "Thêm nhiều hiệu ứng hạt (particle) tinh tế như tia lửa, giọt nước và hạt lấp lánh.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "xaerominimap",
-                                     "title":  "Xaero's Minimap",
-                                     "description":  "Hiển thị bản đồ nhỏ (minimap) trực quan ở góc màn hình kèm tính năng đánh dấu tọa độ.",
+                                     "id":  "waveycapes",
+                                     "title":  "Wavey Capes",
+                                     "description":  "Làm cho áo choàng của nhân vật chuyển động uốn lượn mềm mại theo gió và bước chạy.",
                                      "source":  "Modrinth"
                                  },
                                  {
-                                     "id":  "xaeroworldmap",
-                                     "title":  "Xaero's World Map",
-                                     "description":  "Thêm bản đồ thế giới toàn màn hình hiển thị toàn bộ khu vực đã khám phá.",
-                                     "source":  "Modrinth"
-                                 },
-                                 {
-                                     "id":  "yet_another_config_lib_v3",
-                                     "title":  "YetAnotherConfigLib (YACL)",
-                                     "description":  "Thư viện giao diện cấu hình hiện đại được sử dụng bởi nhiều mod tối ưu và đồ họa.",
+                                     "id":  "yungsmenutweaks",
+                                     "title":  "YUNG's Menu Tweaks",
+                                     "description":  "Tinh chỉnh giao diện menu chính giúp bố cục gọn gàng và dễ thao tác hơn.",
                                      "source":  "Modrinth"
                                  }
                              ]
