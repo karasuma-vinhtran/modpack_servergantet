@@ -4,12 +4,12 @@
     "loader":  "Farbic",
     "packages":  {
                      "base":  {
-                                  "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/v26.12.15/base.zip",
+                                  "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.15/base.zip",
                                   "sha256":  "3671eab3b8f1e31c17af82346e8b221ff1170170d4b3b532e11ba6651c56f944",
                                   "size_bytes":  342195800
                               },
                      "visuals":  {
-                                     "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/v26.12.15/visuals.zip",
+                                     "url":  "https://github.com/karasuma-vinhtran/modpack_servergantet/releases/download/v26.12.15/visuals.zip",
                                      "sha256":  "50543de5fb6b6720a0389128bd0e27a18665e0f1738babc94bf3514bc3c107db",
                                      "size_bytes":  78520375
                                  }
